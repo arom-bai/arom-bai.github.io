@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老板娘大壮_老板娘大壮的店_大壮老板娘的故事</title>
+<meta name="description" content="老板娘大壮官方品牌站，讲述老板娘大壮的创业故事、招牌菜、门店与活动资讯，了解大壮老板娘的经营日常与舌尖味道。">
+<meta name="keywords" content="老板娘大壮,老板娘大壮的店,大壮老板娘的故事">
+<link rel="canonical" href="https://www.dazhuang-lbn.com/">
+<meta property="og:title" content="老板娘大壮 — 一家有故事的社区小店">
+<meta property="og:description" content="老板娘大壮的创业故事、招牌菜与门店资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "老板娘大壮",
+  "alternateName": "老板娘大壮的店",
+  "description": "社区餐饮品牌，主打现炒家常菜与手作面点。",
+  "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1200&q=70",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "清和路 128 号",
+    "addressLocality": "杭州",
+    "addressRegion": "浙江",
+    "postalCode": "310000",
+    "addressCountry": "CN"
+  },
+  "telephone": "+86-571-8888-6666",
+  "openingHours": ["Mo-Su 10:00-22:00"],
+  "priceRange": "¥30-¥80",
+  "url": "https://www.dazhuang-lbn.com/"
+}
+</script>
+<style>
+:root{
+  --brand:#b03a2e;
+  --brand-dark:#7d2419;
+  --brand-soft:#f6e7e4;
+  --ink:#23201e;
+  --ink-2:#4a4441;
+  --line:#e6ddd9;
+  --bg:#fbf7f5;
+  --card:#ffffff;
+  --gold:#c9973f;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(35,32,30,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#fdf6f2;font-size:.82rem;text-align:center;padding:.4rem .8rem;letter-spacing:.04em;
+}
+.topbar strong{color:#ffe9a8}
+
+/* 头部 */
+.header{
+  position:sticky;top:0;z-index:50;background:rgba(251,247,245,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;color:var(--brand);letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:1rem;font-weight:700;letter-spacing:0;
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  color:var(--ink-2);font-size:.94rem;padding:.5rem .7rem;border-radius:8px;transition:.25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.search-box{
+  display:flex;align-items:center;gap:.3rem;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.25rem .35rem .25rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;font-size:.9rem;outline:none;width:8.5rem;color:var(--ink);
+  font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.84rem;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;padding:clamp(2.5rem,7vw,5.5rem) 0;
+  background:
+    radial-gradient(circle at 85% 20%,rgba(176,58,46,.12),transparent 55%),
+    linear-gradient(180deg,#fdf6f4,#fbf7f5);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--brand);
+  border:1px solid rgba(176,58,46,.35);border-radius:999px;padding:.25rem .8rem;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.2rem 0 1rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:var(--brand-soft);z-index:-1;border-radius:4px}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.08rem);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(176,58,46,.25)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:var(--card)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .9rem;border-top:1px solid var(--line)}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;transition:.25s}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(176,58,46,.3)}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-2)}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:.2rem 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.12em;color:var(--brand);
+  background:var(--brand-soft);border-radius:6px;padding:.16rem .6rem;margin-bottom:.5rem;font-weight:700;
+}
+
+/* 故事区 */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.story-grid figure{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.story-body p{color:var(--ink-2);margin:.7rem 0}
+.story-body blockquote{
+  margin:1.4rem 0;padding:1rem 1.3rem;border-left:4px solid var(--brand);background:var(--card);
+  border-radius:0 var(--radius) var(--radius) 0;color:var(--ink);font-size:1rem;
+}
+.story-body cite{display:block;margin-top:.5rem;font-size:.84rem;color:var(--ink-2);font-style:normal}
+
+/* 招牌菜 / 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(176,58,46,.35)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem}
+.price{color:var(--brand);font-weight:700;font-size:.95rem}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);border-radius:999px;
+  padding:.3rem .8rem;font-size:.8rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:700}
+.mini-btn.saved{background:#fdf3e0;border-color:var(--gold);color:#8a6218;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  transition:.3s;display:flex;flex-direction:column;gap:.5rem;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-4px);border-color:rgba(176,58,46,.3)}
+.news-meta{font-size:.8rem;color:var(--ink-2);letter-spacing:.03em}
+.news-item h3{margin:.1rem 0;font-size:1.06rem;line-height:1.45}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.news-item details{margin-top:.4rem;font-size:.88rem}
+.news-item summary{cursor:pointer;color:var(--brand);font-weight:600;outline:none}
+.news-item details p{margin:.5rem 0 0;color:var(--ink-2)}
+
+/* 常见问题 */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;transition:.2s;
+}
+.faq-item button:hover{background:var(--brand-soft)}
+.faq-item .plus{color:var(--brand);transition:.3s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-panel p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.9rem}
+
+/* 门店/到店 */
+.visit{background:linear-gradient(180deg,#fbf7f5,#f6ecea)}
+.visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,2.5rem);align-items:stretch}
+.visit-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;box-shadow:var(--shadow)}
+.visit-card h3{margin-top:0}
+.visit-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.visit-list li{display:flex;gap:.7rem;font-size:.92rem;color:var(--ink-2)}
+.visit-list b{color:var(--ink);flex:none;min-width:4.2rem}
+.visit-figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.visit-figure img{width:100%;height:100%;min-height:260px;object-fit:cover}
+
+/* 页脚 */
+.footer{background:#2a2321;color:#d9cdc8;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+.footer p{margin:.3rem 0;color:#b9aaa4}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer a{color:#d9cdc8}
+.footer a:hover{color:#ffd98a}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9c8c86;font-size:.82rem}
+
+/* 悬浮按钮 */
+.float{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:60}
+.float button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:var(--card);
+  color:var(--brand);cursor:pointer;font-size:1rem;box-shadow:var(--shadow);transition:.25s;
+  display:grid;place-items:center;font-family:inherit;
+}
+.float button:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,150%);
+  background:#2a2321;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:99;opacity:0;transition:.35s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .search-box input{width:7rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .header-in{flex-wrap:wrap}
+  .nav{
+    display:none;flex-direction:column;align-items:stretch;width:100%;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:.5rem;margin-top:.5rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem}
+  .search-box{order:3;width:100%;margin-top:.5rem}
+  .search-box input{width:100%;flex:1}
+  .stats{grid-template-columns:1fr}
+  .story-grid,.news,.faq-grid,.visit-grid,.footer-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .hero{padding-top:2rem}
+  section{padding:2.2rem 0}
+  .float{right:.7rem;bottom:.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">老板娘大壮的店 · 今日现炒现做 · 到店自取与外卖同步营业 <strong>营业至 22:00</strong></div>
+
+<header class="header">
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="老板娘大壮 首页">
+      <span class="mark" aria-hidden="true">壮</span>老板娘大壮
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#story">品牌故事</a>
+      <a href="#dishes">招牌味道</a>
+      <a href="#news">经营资讯</a>
+      <a href="#faq">常见问答</a>
+      <a href="#visit">门店到店</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜招牌菜 / 资讯" aria-label="输入关键词搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">社区餐饮 · 清和路 128 号</span>
+          <h1 id="hero-title">老板娘大壮：把<em>家常味道</em>做成一家人的饭桌</h1>
+          <p class="lead">老板娘大壮不追求花哨的摆盘，只认一口踏实的锅气。每天清晨六点去市场挑菜，中午开火现炒，晚上九点半收摊记账。一家小店，靠的是回头客的一句“还是老味道”。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#dishes">看看今天吃什么</a>
+            <a class="btn btn-ghost" href="#story">读老板娘大壮的故事</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>10 年</b><span>清和路一线灶台经验</span></div>
+            <div class="stat"><b>68 道</b><span>常驻家常菜与手作面点</span></div>
+            <div class="stat"><b>4.9 分</b><span>本地食客综合口碑评分</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=70" alt="老板娘大壮在小店后厨掌勺现炒家常菜的场景">
+          <figcaption>老板娘大壮在后厨现炒青椒肉丝，明火快炒 90 秒出锅。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">品牌故事</span>
+        <h2 id="story-title">从一台旧炒锅开始：大壮老板娘的故事</h2>
+        <p>很多人第一次听说老板娘大壮，是因为朋友一句“带你去吃那家锅气很足的店”。这家店的来历并不传奇，却足够具体。</p>
+      </div>
+      <div class="story-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1100&q=70" alt="老板娘大壮的店面门头与暖色灯光下的堂食区域">
+        </figure>
+        <div class="story-body">
+          <p>老板娘大壮原本在工厂食堂帮厨，练出一手又快又稳的涨勺功夫。2016 年清和路的小铺面转租，她用攒下的钱买下一台旧炒锅，门口支起两张折叠桌，第一天的营业额是 186 元。</p>
+          <p>她给自己的店定下三条规矩：蔬菜当天买、肉当天切、汤底当天吊。看似笨拙，却让“老板娘大壮”这四个字慢慢成了街坊的暗号——加班晚了，就来一份番茄鸡蛋面；周末带娃，就点一份清炖萝卜排骨。</p>
+          <p>十年过去，店里从两张桌变成十张桌，菜单上多了手作面点和季节小炒，但招牌位置的青椒肉丝从没换过配方。老板娘大壮说，菜品可以增，口味不能飘，客人记住的从来不是营销，是那股熟悉的锅气。</p>
+          <blockquote>
+            “我不懂什么复杂的管理，只知道把每一位客人当成来我家吃饭的人。”
+            <cite>—— 老板娘大壮</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 招牌味道 + 筛选/点赞/收藏 -->
+  <section id="dishes" aria-labelledby="dishes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">招牌味道</span>
+        <h2 id="dishes-title">老板娘大壮店里最常被点的几道</h2>
+        <p>按分类筛选，点一下爱心或星标，看看街坊们的选择。所有菜品均为当日现制，售完即止。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="菜品分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="stir" role="tab" aria-selected="false">现炒小炒</button>
+        <button class="chip" data-filter="noodle" role="tab" aria-selected="false">手作面点</button>
+        <button class="chip" data-filter="soup" role="tab" aria-selected="false">慢火汤品</button>
+      </div>
+
+      <div class="cards" id="dishCards">
+        <article class="card" data-cat="stir" data-keyword="青椒肉丝 现炒 家常菜">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=70" alt="老板娘大壮招牌青椒肉丝，肉丝滑嫩配青椒明火快炒">
+          <div class="card-body">
+            <h3>青椒肉丝</h3>
+            <p>里脊现切上浆，青椒切丝不腌，大火 90 秒出锅，是老板娘大壮家的原点菜品。</p>
+            <div class="card-foot">
+              <span class="price">¥ 32</span>
+              <span>
+                <button class="mini-btn like" data-likes="128" aria-pressed="false">♡ 128</button>
+                <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stir" data-keyword="番茄鸡蛋 现炒 下饭菜">
+          <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=800&q=70" alt="老板娘大壮番茄鸡蛋，汤汁浓稠适合拌饭">
+          <div class="card-body">
+            <h3>番茄鸡蛋</h3>
+            <p>番茄去皮炒出沙，鸡蛋分两次下锅，酸甜里带一点回甘，拌饭能吃两碗。</p>
+            <div class="card-foot">
+              <span class="price">¥ 24</span>
+              <span>
+                <button class="mini-btn like" data-likes="96" aria-pressed="false">♡ 96</button>
+                <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="noodle" data-keyword="番茄鸡蛋面 手作面 早餐">
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=70" alt="老板娘大壮手作番茄鸡蛋面，面条筋道汤头清亮">
+          <div class="card-body">
+            <h3>手作番茄鸡蛋面</h3>
+            <p>面条每日现擀现切，汤头用番茄与骨汤同煮，加班的晚上来一碗最稳妥。</p>
+            <div class="card-foot">
+              <span class="price">¥ 18</span>
+              <span>
+                <button class="mini-btn like" data-likes="152" aria-pressed="false">♡ 152</button>
+                <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="soup" data-keyword="萝卜排骨 清炖 汤品">
+          <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=70" alt="老板娘大壮清炖萝卜排骨汤，汤色清亮萝卜酥软">
+          <div class="card-body">
+            <h3>清炖萝卜排骨汤</h3>
+            <p>小火吊煮两小时，萝卜酥而不烂，适合带小孩和老人的家庭聚餐。</p>
+            <div class="card-foot">
+              <span class="price">¥ 38</span>
+              <span>
+                <button class="mini-btn like" data-likes="74" aria-pressed="false">♡ 74</button>
+                <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stir" data-keyword="蒜蓉时蔬 时令蔬菜 家常">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" alt="老板娘大壮蒜蓉时蔬，绿叶菜翠绿爽口">
+          <div class="card-body">
+            <h3>蒜蓉时蔬</h3>
+            <p>按季节更换菜心、油麦菜或芥蓝，蒜香足、油不多，是这桌菜的解腻担当。</p>
+            <div class="card-foot">
+              <span class="price">¥ 22</span>
+              <span>
+                <button class="mini-btn like" data-likes="63" aria-pressed="false">♡ 63</button>
+                <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="noodle" data-keyword="手作生煎 面点 早餐">
+          <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&fit=crop&w=800&q=70" alt="老板娘大壮手作生煎包，底部焦脆顶部松软">
+          <div class="card-body">
+            <h3>手作生煎</h3>
+            <p>每天上午现包，底部煎至焦脆，肉馅带汤汁，不少客人专程早上来排队。</p>
+            <div class="card-foot">
+              <span class="price">¥ 16</span>
+              <span>
+                <button class="mini-btn like" data-likes="118" aria-pressed="false">♡ 118</button>
+                <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="dishEmpty" hidden>没有找到匹配的菜品，换个关键词试试，比如“面”“汤”“现炒”。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">经营资讯</span>
+        <h2 id="news-title">老板娘大壮的近期动态</h2>
+        <p>门店调整、季节菜单与街坊活动的第一手记录，点开可查看详情。</p>
+      </div>
+      <div class="news" id="newsList">
+        <article class="news-item" data-keyword="冬季菜单 时令 上新">
+          <span class="news-meta">2026-12-18 · 菜单更新</span>
+          <h3>冬季暖锅系列上线，老板娘大壮加推三款慢火汤</h3>
+          <p>寒潮之后，店里把汤品从三款扩到六款，白萝卜、山药与菌菇成为主角。</p>
+          <details>
+            <summary>展开阅读</summary>
+            <p>老板娘大壮介绍，冬季汤品全部提前一晚备料，第二天早上开火慢炖。新增的菌菇鸡汤与山药排骨汤采用同锅不同火的方式，保证汤色清亮。到店客人可自选加面，汤底不额外加价。</p>
+          </details>
+        </article>
+
+        <article class="news-item" data-keyword="清和路 门店 营业时间">
+          <span class="news-meta">2026-12-06 · 门店公告</span>
+          <h3>清和路店周末延时营业至 22:30</h3>
+          <p>为照顾夜间加班的街坊，周六与周日晚间时段延长半小时。</p>
+          <details>
+            <summary>展开阅读</summary>
+            <p>延时营业期间，现炒类菜品照常供应，手作面点保留番茄鸡蛋面与清汤面两款。老板娘大壮提醒，夜间出货量有限，如需生煎等现包面点，建议提前一小时到店或电话留货。</p>
+          </details>
+        </article>
+
+        <article class="news-item" data-keyword="社区活动 街坊 公益">
+          <span class="news-meta">2026-11-22 · 街坊活动</span>
+          <h3>“一碗面”街坊日：每周三午餐面食立减</h3>
+          <p>老板娘大壮把每月第三个周三定为街坊日，见面食套餐立减三元。</p>
+          <details>
+            <summary>展开阅读</summary>
+            <p>活动不限人数，堂食与自取均可参与。老板娘大壮表示，这条街上的老邻居陪了小店十年，一碗面的折扣不算什么，重要的是大家可以常来坐坐、聊两句。</p>
+          </details>
+        </article>
+
+        <article class="news-item" data-keyword="后厨 卫生 明厨亮灶">
+          <span class="news-meta">2026-11-05 · 后厨记录</span>
+          <h3>明厨亮灶改造完成，后厨操作全程可见</h3>
+          <p>灶台与配菜区加装透明隔断，客人等餐时可以直接看到出锅过程。</p>
+          <details>
+            <summary>展开阅读</summary>
+            <p>改造后，洗切与炒制分区更清晰，生熟砧板分开摆放。老板娘大壮说，让客人看得见，比自己嘴上说卫生要有说服力得多。改造期间门店未停业，感谢街坊的理解。</p>
+          </details>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问答 -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faq-title">关于老板娘大壮，你可能想问的</h2>
+        <p>点击问题即可展开答案，没找到答案的可以直接到店问老板娘。</p>
+      </div>
+      <div class="faq-grid" id="faqGrid">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">老板娘大壮的店可以预定座位吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-panel"><p>可以。四人以上建议提前一天电话预定，尤其周末中午与晚间时段。小店座位不多，定金按说明执行，到店如遇变动请提前两小时告知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">菜品辣度可以调整吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-panel"><p>现炒类菜品辣度可调，下单时说明“微辣 / 不辣”即可。青椒肉丝与蒜蓉时蔬属于可调范围，腌制类与成品汤品口味固定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">支持外卖与到店自取吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-panel"><p>支持。到店自取有单独取餐口，一般二十分钟内可取；外卖平台同步上线，汤品与生煎类会做防洒与透气包装处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">招牌手作面点什么时候有货？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-panel"><p>生煎类每天上午 8:30 与下午 4:30 各出一批，售完即止；手擀面全天现切，晚间 21:00 后视剩余面团供应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">可以承接小型聚餐吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-panel"><p>老板娘大壮的店可承接 8 至 12 人的小型聚餐，需提前三天沟通菜单与预算，店里会按人数配汤与主食，不做固定套餐，按实际现炒数量结算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">为什么叫“老板娘大壮”？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-panel"><p>店名来自街坊们的称呼。老板娘做事利落、嗓门亮、扛得住一整天灶台，大家就顺口喊她“大壮”。时间久了，她自己也习惯了，店名便这样定下来。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 门店到店 -->
+  <section id="visit" class="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">门店到店</span>
+        <h2 id="visit-title">来清和路，找老板娘大壮吃顿热饭</h2>
+        <p>公交与地铁都在步行可达范围内，门口有少量临时车位，建议错峰前来。</p>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-card">
+          <h3>门店信息</h3>
+          <ul class="visit-list">
+            <li><b>地址</b>浙江省杭州市清和路 128 号一层</li>
+            <li><b>营业</b>每日 10:00 — 22:00，周末延时 22:30</li>
+            <li><b>人均</b>约 ¥30 — ¥80，按现点现做计价</li>
+            <li><b>取餐</b>到店自取 / 外卖平台同步 / 电话留货</li>
+            <li><b>停车</b>门前临时车位 4 个，隔壁停车场可凭小票免两小时</li>
+            <li><b>联系</b>0571-8888-6666</li>
+          </ul>
+        </div>
+        <figure class="visit-figure">
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1000&q=70" alt="老板娘大壮门店内的堂食木桌与开放式取餐台">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>老板娘大壮</h4>
+        <p>一家靠锅气与回头客活下来的社区小店。每天清晨买菜，中午开火，晚上收摊，把家常味道做成一桌热饭。</p>
+        <p>老板娘大壮的店，欢迎常来坐坐。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#dishes">招牌味道</a></li>
+          <li><a href="#news">经营资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#visit">门店到店</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>到店信息</h4>
+        <ul>
+          <li>清和路 128 号一层</li>
+          <li>每日 10:00 — 22:00</li>
+          <li>0571-8888-6666</li>
+          <li><a href="#top">分享本页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老板娘大壮 · 社区餐饮品牌官网</span>
+      <span>本页内容用于品牌展示，门店信息以现场公示为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float">
+  <button id="copyLink" title="复制页面链接" aria-label="复制页面链接">⛓</button>
+  <button id="shareBtn" title="分享给朋友" aria-label="分享给朋友">↗</button>
+  <button id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastTimer = null;
+  function toast(msg){
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 菜品分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#dishCards .card');
+  var emptyBox = document.getElementById('dishEmpty');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(c){
+      var ok = (cat === 'all' || c.dataset.cat === cat);
+      c.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyBox.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      applyFilter(chip.dataset.filter);
+      document.getElementById('searchInput').value = '';
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.dataset.likes, 10);
+      liked = !liked;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.classList.toggle('liked', liked);
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      toast(liked ? '已为这道菜点赞，老板娘大壮会看到的' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      saved = !saved;
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏这道菜，下次来直接点' : '已取消收藏');
+    });
+  });
+
+  /* 搜索过滤（菜品 + 资讯） */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var newsItems = document.querySelectorAll('#newsList .news-item');
+  function doSearch(kw){
+    kw = (kw || '').trim().toLowerCase();
+    if(!kw){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chips[0].classList.add('active'); chips[0].setAttribute('aria-selected','true');
+      applyFilter('all');
+      newsItems.forEach(function(n){ n.style.display = ''; });
+      return;
+    }
+    var dishHit = 0;
+    cards.forEach(function(c){
+      var text = (c.dataset.keyword + ' ' + c.innerText).toLowerCase();
+      var ok = text.indexOf(kw) > -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) dishHit++;
+    });
+    emptyBox.hidden = dishHit !== 0;
+    if(dishHit) toast('找到 ' + dishHit + ' 道相关菜品');
+    var newsHit = 0;
+    newsItems.forEach(function(n){
+      var text = (n.dataset.keyword + ' ' + n.innerText).toLowerCase();
+      var ok = text.indexOf(kw) > -1;
+      n.style.display = ok ? '' : 'none';
+      if(ok) newsHit++;
+    });
+    if(!dishHit && !newsHit) toast('暂未找到“' + kw + '”，试试“面”“汤”“现炒”');
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch(searchInput.value);
+  });
+  var inputTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(inputTimer);
+    inputTimer = setTimeout(function(){ doSearch(searchInput.value); }, 260);
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-panel');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 / 分享 / 回到顶部 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    }else{
+      toast('请手动复制地址栏中的链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('分享提示：把清和路 128 号这一站发给朋友吧');
+  });
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
